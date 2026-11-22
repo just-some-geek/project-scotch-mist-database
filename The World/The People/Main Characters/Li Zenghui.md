@@ -7,8 +7,8 @@
 ><b>Full Name:</b> Li Zenghui</br>
 ><b>Nationality:</b> Kaigaishiman</br>
 ><b>Pronouns:</b> he/him</br>
-><b>Age:</b> 29</br>
-><b>Date of birth:</b> June 19, 1929 </br>
+><b>Age:</b> 34</br>
+><b>Date of birth:</b> June 19, 1924 </br>
   <b>Date of death:</b> April 9, 1958 </br>
 ><b>Height:</b> 5’9</br>
 ><b>Hair:</b> Black
@@ -101,6 +101,7 @@ ___
 -  Named after a member of the band Omnipotent Youth Society
 -  Blatantly inspired by José Rizal and his character Crisostomo Ibarra, additionally inspired by Jerrold Tarog's depiction of Manuel L. Quezon.
 -  Personality partially inspired by Marty Supreme.
+-  Design based off of Tony Leung Chiu Wai
 -  Lives at No. 2, Red Naxela Terrace in the [[Districts of Kaigaishima#**Taishan**|Taishan]] district.
 
 ### Quotes
